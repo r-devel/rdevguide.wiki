@@ -10,7 +10,6 @@
 
 ## Testing
  
-[CI (Continuous Integration) for R-devel](https://github.com/MichaelChirico/r-core-builder)  
 [Mirror of R svn server with Github actions CI for testing patches](https://github.com/jeroen/r-svn)  
 
 ## Bug Reporting/Review
